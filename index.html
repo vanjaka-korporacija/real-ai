@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RealAI V-1.0</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-layout">
+        
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>RealAI</h2>
+            </div>
+            <div class="new-chat">
+                <button>+ Novi Razgovor</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-messages" id="chat-messages">
+                <div class="intro-message">
+                    <h1>Dobar dan</h1>
+                    <p>Ja sam RealAI V-1.0. Spreman sam za obradu vaših upita.</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="chat-input">
+                    <input type="text" id="user-input" placeholder="Unesite svoj upit ovdje...">
+                    <button id="send-button">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        </svg>
+                    </button>
+                </div>
+                <p class="disclaimer">RealAI V-1.0 može generirati lažne ili netočne informacije.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
